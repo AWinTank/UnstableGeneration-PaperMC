@@ -1,0 +1,6 @@
+name: UNSTABLEGENERATION-PAPERMC
+version: 1.0
+main: me.user.unstable.Main  # This must point to your Main class location
+api-version: '1.21'
+author: AWinTank
+description: A Farlands and Great Sea generator with a special void.
